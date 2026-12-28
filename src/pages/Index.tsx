@@ -139,11 +139,9 @@ export default function Index() {
             </p>
             <p>
               I develop algorithmic tools and analytical models to study how privacy, incentives, and workflow design
-               determine whether these technologies improve decision quality and operational performance.
-            </p>
-            <p>
-               In a complementary empirical stream, I apply transformer models to large-scale real-world datasets to evaluate the
-                  operational and societal impact of electric vehicles adoption.
+               determine whether these technologies improve decision quality and operational performance. In a
+               complementary empirical stream, I apply transformer models to large-scale real-world datasets to evaluate
+               the operational and societal impact of electric vehicles adoption.
             </p>
             <p>
               I will join the University of Florida&rsquo;s Warrington College of Business as an Assistant Professor of
