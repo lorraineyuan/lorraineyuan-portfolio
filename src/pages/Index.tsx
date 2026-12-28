@@ -132,6 +132,10 @@ export default function Index() {
               .
             </p>
             <p>
+              I will join the University of Florida&rsquo;s Warrington College of Business as an Assistant Professor of
+              Information Systems and Operations Management (ISOM) in August 2027.
+            </p>
+            <p>
               My research interests center on{" "}
               <strong>responsible AI governance</strong>, with a
               particular emphasis on&nbsp;how data-driven technology and generative AI reshape operational systems across
